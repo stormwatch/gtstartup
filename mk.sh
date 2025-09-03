@@ -33,7 +33,7 @@ esac
 
 cd glamoroustoolkit
 
-for f in ../../scripts/*; do
+for f in ../../scripts/*.st; do
 	loadStFile $f
 done
 
